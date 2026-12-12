@@ -19,7 +19,7 @@
 void print_usage(char *program)
 {
     printf("Usage: %s -u username -c candidate_number\n", program);
-    printf("  -u  your username (use quotes if it has spaces)\n");
+    printf("  -u  your username\n");
     printf("  -c  number of the candidate you are voting for\n");
     printf("  -h  show this help\n");
 }
